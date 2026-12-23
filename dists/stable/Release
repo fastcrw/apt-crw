@@ -5,9 +5,9 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: CRW - Web scraper built for AI agents
-Date: Sun, 20 Dec 2026 03:31:26 +0000
+Date: Wed, 23 Dec 2026 12:36:41 +0000
 SHA256:
- 47ddfb7ba17cde62ec83227b60f00764d2342623e2161df5b9c731e31b01f898     1409 main/binary-amd64/Packages
- 35da8e7b89704c8633c16a2052cc33a5f46ff1e0df2fd10f16a6c3718b5e32f1     1409 main/binary-arm64/Packages
- c82422b21c20d31e707f8ac0e1896969499a1dc738d9c84f6add31110c7b5736      682 main/binary-amd64/Packages.gz
- 12a26a5986193ff05661b80fa753e28a7d743b251b65b39c49996fa3a8e72857      683 main/binary-arm64/Packages.gz
+ d330d4398f5eeb939b7db02e57cf3ae3d606c1c0eadc435ef5edea192fac861d     1409 main/binary-amd64/Packages
+ d9e69432d5ffd4231a8ea77abdf4303e4027415dbf198ddfda45f82e24ec21e7     1409 main/binary-arm64/Packages
+ 700138b9e915de55b0a7f3eab6cea1ac61d87a9f1d460bd8ff5b21fbeb8c8bbe      681 main/binary-amd64/Packages.gz
+ eacc8c3c9366670c8ef6a7f3d495bfb7af527e56c8353058c042128504b01461      680 main/binary-arm64/Packages.gz
