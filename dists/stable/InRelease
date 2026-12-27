@@ -8,25 +8,25 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: CRW - Web scraper built for AI agents
-Date: Wed, 23 Dec 2026 12:36:41 +0000
+Date: Sun, 27 Dec 2026 05:30:34 +0000
 SHA256:
- d330d4398f5eeb939b7db02e57cf3ae3d606c1c0eadc435ef5edea192fac861d     1409 main/binary-amd64/Packages
- d9e69432d5ffd4231a8ea77abdf4303e4027415dbf198ddfda45f82e24ec21e7     1409 main/binary-arm64/Packages
- 700138b9e915de55b0a7f3eab6cea1ac61d87a9f1d460bd8ff5b21fbeb8c8bbe      681 main/binary-amd64/Packages.gz
- eacc8c3c9366670c8ef6a7f3d495bfb7af527e56c8353058c042128504b01461      680 main/binary-arm64/Packages.gz
+ 86b662a0c8d7897e8677a1ab7907fd1812f910a5a437905555f34938c7d6e945     1409 main/binary-amd64/Packages
+ ea7061d77c32f8e2e9d25de2c997204f913d73c4f8ffec70c0dfb9ae6b3b92ef     1409 main/binary-arm64/Packages
+ 9cdf66dce9c67458563a9c45acbb5d1d13ca70f61a366109d680ec51dab50549      680 main/binary-amd64/Packages.gz
+ c9249ae028df19c2c1116e598e2ad09130eeedd560ff8ea56a9c91a05a21b364      683 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEMPG2F/LEdGDO66zdnEx1XZjB26sFAmsrwFkACgkQnEx1XZjB
-26tftw//clRnTemnVMWXxlZsvBnzOECKPtrcGwI+qyzrw4cCJEHaKGb6CV1MaH0W
-NsuRBCkUBwMnpdmc79dUyeFD9cw36TLENsNuIst40XvYNYAmwCfwqbVo8KU2EzkL
-7CWUDmoQ71txz87G5HIboIXtO8i4V3D8GwhAp7FU2JnkTMU/jCmSXu3mgfDLM+DD
-qUgbvT956LFVwbu3AUanARRtBiLsUBUXQ+tk/hGweG6zEYqb1MgDH5H4oFjZM7G/
-8kQnOk1NmY7qo8dKcKatXLTrhJyoHyRzACIsnG5KrH+QllemfpKeXVmkOt2Byas5
-/NRDo6wapbYbPZanJoulCiVrpWHsvB4mbCuN+U4aD1v7kFs5X+c8H/pG8U50qWKI
-NTXpuECOq7JlASddGGvPq+3MhgH9VZlFeZe8XrdA8Mv6lO15TZJMdLNMkmkeJdXl
-UInqoxHIkfQ+I6dSkU2MaouYZvR4XvxcII3wunKsyQSmobIlvTDUqGugxTk2wXGo
-Xbl52JTd2D+tzC0yLedkmSOXVhqWSonjm0xDUgxsFyp5lAgXk9LDCvmxVSQbzmmR
-gtQN84/03MoM9P9EWoNS6ry3ZsYzk38EK+KQO5Xi9n4rOZ8MbUJRWZHpmIyJhlZa
-L3oHq2BgK/oYzKpngh9mWtlDMwuOE4vCE8eF+WKTrSmYkiBHAgQ=
-=+jtB
+iQIzBAEBCgAdFiEEMPG2F/LEdGDO66zdnEx1XZjB26sFAmswonoACgkQnEx1XZjB
+26t99hAAu6MVQX0qXQPRGb6giuHQAKzaTzYgr/yh7+XTOlL99bZQZ+4/pNQHHYqD
+tP3qxrFeGeozlEYS8YYNp8lxy+Ov1vdu3j0lHdyM7RQS+D76Tmxg9i9IN42kf3bd
+oZvd8S7FTmh2OCNsAarB6qp+UsdLQ3YcaP98QN5QmS4/w/K6T0syMf0kbZfFj4rP
+i+hWTHAp9ENJlPBC/NAmTJCJ+ybw6k9wFMj3zV0OewImsYc5rJ0ofP/9/lVd9umo
++4l3Eg6joCIm9kvmyd2SS5NOeFGD3SU60NjrFaZ7D15D7JYMANM7IPjDuGyS8peJ
+xWamFT1uKW8ngOnOiRAPXVcZ5l46v5yqtbZZpmRGZlftMKiEiFPfqSOQPQEcGAkK
+AuKSql+OweeK+B2xalYrIA6yC6icj/kHQ7T3u4smJiuo0P2/mN9NguJuPi6F575u
+Mna2OKZb9ez7IX8/q8MdH22bAd4Mf3v1QKwBmx/ApcH5YGWPhl8LFXz+RAT/bq1B
+CHHEPjZtmEfj0eY0lcjokaUAt68Pu5CDIz0Neyms2PHWIHNldQuOZer50rjCmrHs
+zeNZIK2U207eN8B2D7wkAOQqsmlyyGs1z9dP1vE8EfYSodhEohT8J+McJAMJXk2s
+Pz99jRRxF/o6xkLuNonyfnD2EvKZwWoDXH1yFnnK+FB6sRIZjig=
+=+6hg
 -----END PGP SIGNATURE-----
