@@ -1,43 +1,43 @@
 Package: crw
-Version: 0.62.0
+Version: 0.62.1
 Architecture: amd64
 Maintainer: CRW <crw@fastcrw.com>
-Installed-Size: 42436
-Filename: pool/crw_0.62.0_amd64.deb
-Size: 14197408
-MD5sum: 2c2f6095ae58001f0a85d6e48ec14ae6
-SHA1: b1079b942b07868ce5082585194fde485880c5f7
-SHA256: cd041cc462a59b5c66b4bf2248ee3f37f8bd20eb928f4f78cc4cb504cc682f29
+Installed-Size: 42576
+Filename: pool/crw_0.62.1_amd64.deb
+Size: 14228402
+MD5sum: 9ff6ddd9550f7fde40e96064cb117f2d
+SHA1: 4ccb80f9384fd0707b9c32890b01fa3d4d33c52f
+SHA256: 40aa79bdd586718c592e62bbf6c6bcccb76253acdd87be47bbd67dd2eafe7d04
 Section: web
 Priority: optional
 Homepage: https://github.com/fastcrw/crw
 Description: Fast web scraper CLI for AI agents. Markdown output, zero config.
 
 Package: crw-mcp
-Version: 0.62.0
+Version: 0.62.1
 Architecture: amd64
 Maintainer: CRW <crw@fastcrw.com>
-Installed-Size: 33836
-Filename: pool/crw-mcp_0.62.0_amd64.deb
-Size: 11548300
-MD5sum: 3599cd03f4062d1672d626bd620f5b54
-SHA1: 04f34b6ec8624c87d29fe85edf8b11a17b89077d
-SHA256: 4ecae73e95cb387279f15e881d6b8b8a73e1e15456f46ddd4bcdb709516eef48
+Installed-Size: 33860
+Filename: pool/crw-mcp_0.62.1_amd64.deb
+Size: 11527868
+MD5sum: 1369b0ca923a51a2b485b4de508a57d9
+SHA1: 7a48bc6873927f67eb3d8c6cb5256f8a4c380aad
+SHA256: 4bd07a11dbacf162d097ba33684def7079b6c02ea62b0de3b279f41a0796176b
 Section: web
 Priority: optional
 Homepage: https://github.com/fastcrw/crw
 Description: MCP server for web scraping — works with Claude, Cursor, etc.
 
 Package: crw-server
-Version: 0.62.0
+Version: 0.62.1
 Architecture: amd64
 Maintainer: CRW <crw@fastcrw.com>
-Installed-Size: 35240
-Filename: pool/crw-server_0.62.0_amd64.deb
-Size: 11970844
-MD5sum: a92ece49d0936fe13662a836b56750aa
-SHA1: 6066d0623b46ce00286ea853fa3fbf53bda29a1d
-SHA256: 1b8f8c3dafeb703a42c3f24905a6ba451ded6a2a38a4a6d4c61231b3a3793d02
+Installed-Size: 35280
+Filename: pool/crw-server_0.62.1_amd64.deb
+Size: 11969880
+MD5sum: 76a140a11ce4bc1bb3ed9cbb327a410f
+SHA1: dbf8f5b59ca2980667deba93f52c75124b45da72
+SHA256: 36d063dcdb951631db362451c1cfc674394832c97f782f3bb0f7ba4cd6162718
 Section: web
 Priority: optional
 Homepage: https://github.com/fastcrw/crw
